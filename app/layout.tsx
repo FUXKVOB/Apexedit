@@ -9,7 +9,6 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: 'Apexedit – Video Editor',
   description: 'Apexedit – professional video editor with multi-track timeline, real-time preview, effects, and export.',
-  generator: 'v0.app',
   icons: {
     icon: [
       {
