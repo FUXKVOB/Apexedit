@@ -1,0 +1,28 @@
+[package]
+name = "apexedit"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "apexedit_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-shell = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+image = "0.25"
+base64 = "0.22"
+uuid = { version = "1", features = ["v4"] }
+# Audio decoding & playback
+rodio = "0.20"
+crossbeam-channel = "0.5"
+which = "6"
+fastrand = "2"
